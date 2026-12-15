@@ -1,8 +1,8 @@
 # 蘭室秘蔵 原文・現代語訳
 
-金の李杲（東垣）の『蘭室秘藏』三巻の原文を、論と方ごとの小さな単位に分け、資料間の異同（校異）・校訂・注釈、日本語訳を付けて、人にも機械にも読みやすい形にしたもの。
+金の李杲（東垣）の『蘭室秘藏』三巻の原文を、論と方ごとの小さな単位に分け、資料間の異同（校異）・校訂・注釈、日本語訳・英訳を付けて、人にも機械にも読みやすい形にしたもの。
 
-全307単位について、句読点つきの原文、校異・校訂・注釈、日本語訳（原文の訳）がそろっている。英訳と解説はない。
+全307単位について、句読点つきの原文、校異・校訂・注釈、日本語訳・英訳（原文の訳）がそろっている。解説はない。
 
 ## 構成
 
@@ -12,6 +12,7 @@ NN/             篇（00 提要、01〜06 巻上、07〜12 巻中、13〜21 巻�
   index.md      単位の一覧
   NNN.md        原文（句読点つき）＋校異・校訂・注釈
   NNN.ja.md     日本語訳：原文の訳
+  NNN.en.md     英訳：同じ内容の英語版
 ```
 
 - 篇は底本（中醫笈成）の門の順に 01〜21 の番号を付けた（巻上は飲食労倦門〜眼耳鼻門、巻中は頭痛門〜婦人門、巻下は大便結燥門〜小児門）。篇の名は各篇の `index.md` にある。00 は四庫全書本の提要（底本にない）。
@@ -30,7 +31,7 @@ NN/             篇（00 提要、01〜06 巻上、07〜12 巻中、13〜21 巻�
 | title | 単位の題 |
 | punctuated | 原文に句読点があるか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
 
 ### 訳の書き方
 
@@ -39,6 +40,7 @@ NN/             篇（00 提要、01〜06 巻上、07〜12 巻中、13〜21 巻�
 - 【校訂】は訳の該当箇所に〔 〕で示した。【校異】は意味の変わるものだけ〔四庫本は…に作る〕で示した。
 - 訳語と表記は、傷寒論・金匱要略などと同じ方針である。
 - 訳は、原文から訳し直した独立の訳と突き合わせる再検討を2回行い、見つかった誤り（一回目32件、二回目8件。原文の句読点の直しを含む）を直した。
+- 英訳は日本語訳と同じ単位・同じ段落で、原文から訳し、日本語訳で意味を確かめた。術語・方剤・生薬の英語は、原則としてこのプロジェクトの用語集に合わせた（方剤・生薬は各単位の初出に「ピンイン（読み; 英名）」）。同じ李杲の『内外傷弁惑論』と同じ文の所は、その英訳と言い回しをそろえた。英訳は2回のチェック（型の一斉点検、独立の訳・他の古典の英訳との照合）を経ている。
 
 ## 底本と、本文の補い・訂正
 
@@ -77,4 +79,4 @@ NN/             篇（00 提要、01〜06 巻上、07〜12 巻中、13〜21 巻�
 
 ## English summary
 
-Structured edition of the *Lanshi micang* (*Secret Treasury of the Orchid Chamber*) by Li Gao (Dongyuan), based on the Zhongyi jicheng transcription (Ming small-format edition and the Siku quanshu edition), divided into 307 units (discourses and formulas), with punctuation transferred from another Zhongyi jicheng text, textual notes collated against the Siku quanshu edition, and Japanese translations. No English translation is included. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Lanshi micang* (*Secret Treasury of the Orchid Chamber*) by Li Gao (Dongyuan), based on the Zhongyi jicheng transcription (Ming small-format edition and the Siku quanshu edition), divided into 307 units (discourses and formulas), with punctuation transferred from another Zhongyi jicheng text, textual notes collated against the Siku quanshu edition, and Japanese and English translations. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
